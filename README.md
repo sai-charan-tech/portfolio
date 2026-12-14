@@ -22,7 +22,7 @@ Open [the portfolio](http://127.0.0.1:8080/). The **Watch intro** button opens a
 
 | Source repository | Try this | Page source | Video |
 | --- | --- | --- | --- |
-| [Face Recognition Attendance Management](https://github.com/sai-charan-tech/Face-recognisation-System) | Check the 11:00 threshold | [Page](dist/projects/smart-attendance.html#demo) | [Film](dist/assets/tours/attendance.mp4) |
+| [Face Recognition Attendance Management](https://github.com/sai-charan-tech/face-recognition-attendance-management) | Check the 11:00 threshold | [Page](dist/projects/smart-attendance.html#demo) | [Film](dist/assets/tours/attendance.mp4) |
 | [OmniSupport AI](https://github.com/sai-charan-tech/AI-CUSTOMER-CHAT-SUPPORT-SYSTEM) | Ask for an order update in Telugu | [Page](dist/projects/ai-customer-support.html#demo) | [Film](dist/assets/tours/customer.mp4) |
 | [AI Security Camera](https://github.com/sai-charan-tech/Ai-based-secuity-camera) | Compare two visitor events | [Page](dist/projects/ai-security-camera.html#scene) | [Film](dist/assets/tours/camera.mp4) |
 | [NIRMAN](https://github.com/sai-charan-tech/Nirman-House-Constrcution-guider) | Move a plot away from water | [Page](dist/projects/nirman.html#scene) | [Film](dist/assets/tours/nirman.mp4) |
