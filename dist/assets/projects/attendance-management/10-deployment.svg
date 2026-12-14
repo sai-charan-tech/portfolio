@@ -1,0 +1,75 @@
+<svg width="697pt" height="203pt"
+ viewBox="0.00 0.00 696.72 202.72" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(27.36 175.36)">
+<title>Attendance Management · Local deployment topology</title>
+<polygon fill="#f6f9fc" stroke="transparent" points="-27.36,27.36 -27.36,-175.36 669.36,-175.36 669.36,27.36 -27.36,27.36"/>
+<text text-anchor="middle" x="321" y="-131.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45">Local deployment topology</text>
+<text text-anchor="middle" x="321" y="-113.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45"> </text>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#123454" stroke="#123454" stroke-width="1.3" d="M175,-104C175,-104 51,-104 51,-104 45,-104 39,-98 39,-92 39,-92 39,-80 39,-80 39,-74 45,-68 51,-68 51,-68 175,-68 175,-68 181,-68 187,-74 187,-80 187,-80 187,-92 187,-92 187,-98 181,-104 175,-104"/>
+<text text-anchor="middle" x="113" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Desktop machine</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M66,-36C66,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 66,0 66,0 72,0 78,-6 78,-12 78,-12 78,-24 78,-24 78,-30 72,-36 66,-36"/>
+<text text-anchor="middle" x="39" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">MySQL</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M93.56,-67.66C84.38,-59.47 73.33,-49.62 63.58,-40.92"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="65.17,-39.06 58.31,-36.22 61.91,-42.71 65.17,-39.06"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M263.5,-36C263.5,-36 108.5,-36 108.5,-36 102.5,-36 96.5,-30 96.5,-24 96.5,-24 96.5,-12 96.5,-12 96.5,-6 102.5,0 108.5,0 108.5,0 263.5,0 263.5,0 269.5,0 275.5,-6 275.5,-12 275.5,-12 275.5,-24 275.5,-24 275.5,-30 269.5,-36 263.5,-36"/>
+<text text-anchor="middle" x="186" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">Shared desktop folder</text>
+</g>
+<!-- n0&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n0&#45;&gt;n2</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M132.18,-67.66C141.15,-59.55 151.94,-49.8 161.49,-41.16"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="163.4,-42.74 166.95,-36.22 160.11,-39.1 163.4,-42.74"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#123454" stroke="#123454" stroke-width="1.3" d="M431.5,-104C431.5,-104 320.5,-104 320.5,-104 314.5,-104 308.5,-98 308.5,-92 308.5,-92 308.5,-80 308.5,-80 308.5,-74 314.5,-68 320.5,-68 320.5,-68 431.5,-68 431.5,-68 437.5,-68 443.5,-74 443.5,-80 443.5,-80 443.5,-92 443.5,-92 443.5,-98 437.5,-104 431.5,-104"/>
+<text text-anchor="middle" x="376" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Flask port 5000</text>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M446.5,-36C446.5,-36 305.5,-36 305.5,-36 299.5,-36 293.5,-30 293.5,-24 293.5,-24 293.5,-12 293.5,-12 293.5,-6 299.5,0 305.5,0 305.5,0 446.5,0 446.5,0 452.5,0 458.5,-6 458.5,-12 458.5,-12 458.5,-24 458.5,-24 458.5,-30 452.5,-36 446.5,-36"/>
+<text text-anchor="middle" x="376" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">backend data folder</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge3" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M376,-67.66C376,-60.29 376,-51.57 376,-43.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="378.45,-43.45 376,-36.45 373.55,-43.45 378.45,-43.45"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#123454" stroke="#123454" stroke-width="1.3" d="M630,-104C630,-104 474,-104 474,-104 468,-104 462,-98 462,-92 462,-92 462,-80 462,-80 462,-74 468,-68 474,-68 474,-68 630,-68 630,-68 636,-68 642,-74 642,-80 642,-80 642,-92 642,-92 642,-98 636,-104 630,-104"/>
+<text text-anchor="middle" x="552" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Separate SMS process</text>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M614,-36C614,-36 490,-36 490,-36 484,-36 478,-30 478,-24 478,-24 478,-12 478,-12 478,-6 484,0 490,0 490,0 614,0 614,0 620,0 626,-6 626,-12 626,-12 626,-24 626,-24 626,-30 620,-36 614,-36"/>
+<text text-anchor="middle" x="552" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">External gateway</text>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge4" class="edge">
+<title>n5&#45;&gt;n6</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M552,-67.66C552,-60.29 552,-51.57 552,-43.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="554.45,-43.45 552,-36.45 549.55,-43.45 554.45,-43.45"/>
+</g>
+</g>
+</svg>

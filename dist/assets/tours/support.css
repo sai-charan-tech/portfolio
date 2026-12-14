@@ -1,0 +1,11 @@
+.orbit-ring{position:relative;width:0;height:0;transform-style:preserve-3d;animation:spin 18s linear infinite}
+.orbit-ring div{position:absolute;width:130px;height:130px;margin:-65px;display:grid;place-content:center;font-size:3rem;border-radius:28px;background:linear-gradient(145deg,#8b6cffcc,#4ce0d255);box-shadow:0 0 35px #8b6cff88;transform:rotateY(calc(var(--i)*60deg)) translateZ(260px)}
+.orbit-ring small{font-size:.8rem}
+@keyframes spin{from{transform:rotateX(-12deg) rotateY(0)}to{transform:rotateX(-12deg) rotateY(360deg)}}
+.bot{position:absolute;font-size:7rem;animation:scanfloat 3s ease-in-out infinite}.ph h3{font-size:1rem}.b{padding:9px 11px;border-radius:14px;background:#ffffff18}.u{background:var(--v);align-self:flex-end}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:8px}.g .b{text-align:center;font-size:1.6rem}
+.bars{display:flex;align-items:end;gap:9px;height:130px}.bars i{flex:1;height:var(--h);background:linear-gradient(var(--c),var(--v));border-radius:6px;animation:grow 2s ease-in-out infinite alternate;transform-origin:bottom}
+@keyframes grow{from{transform:scaleY(.35)}}
+.typing{animation:blink 1s infinite alternate}@keyframes blink{to{opacity:.3}}
+@media(max-width:600px){.orbit-ring div{transform:rotateY(calc(var(--i)*60deg)) translateZ(150px);width:90px;height:90px;margin:-45px;font-size:2rem}}
+.ph{height:100%;background:linear-gradient(#29206b,#151040);padding:25px 14px;display:flex;flex-direction:column;gap:12px;font-size:.89rem;--v:#7150d5;--c:#4ce0d2} .ph h3{line-height:1.35;color:#fff;margin:0 0 5px;font-size:1.12rem}.ph .b{border-radius:13px}.ph .bars{height:150px}

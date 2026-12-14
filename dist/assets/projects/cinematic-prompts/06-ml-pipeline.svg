@@ -1,0 +1,51 @@
+<svg width="321pt" height="339pt"
+ viewBox="0.00 0.00 320.72 338.72" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(27.36 311.36)">
+<title>AI Cinematic Video Prompt Generator · Model and retrieval pipeline</title>
+<polygon fill="#f6f9fc" stroke="transparent" points="-27.36,27.36 -27.36,-311.36 293.36,-311.36 293.36,27.36 -27.36,27.36"/>
+<text text-anchor="middle" x="133" y="-267.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45">Model and retrieval pipeline</text>
+<text text-anchor="middle" x="133" y="-249.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45"> </text>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#123454" stroke="#123454" stroke-width="1.3" d="M196.5,-240C196.5,-240 69.5,-240 69.5,-240 63.5,-240 57.5,-234 57.5,-228 57.5,-228 57.5,-216 57.5,-216 57.5,-210 63.5,-204 69.5,-204 69.5,-204 196.5,-204 196.5,-204 202.5,-204 208.5,-210 208.5,-216 208.5,-216 208.5,-228 208.5,-228 208.5,-234 202.5,-240 196.5,-240"/>
+<text text-anchor="middle" x="133" y="-218.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Scene description</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M209,-172C209,-172 57,-172 57,-172 51,-172 45,-166 45,-160 45,-160 45,-148 45,-148 45,-142 51,-136 57,-136 57,-136 209,-136 209,-136 215,-136 221,-142 221,-148 221,-148 221,-160 221,-160 221,-166 215,-172 209,-172"/>
+<text text-anchor="middle" x="133" y="-150.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Formatted instruction</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M133,-203.66C133,-196.29 133,-187.57 133,-179.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="135.45,-179.45 133,-172.45 130.55,-179.45 135.45,-179.45"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M190.5,-104C190.5,-104 75.5,-104 75.5,-104 69.5,-104 63.5,-98 63.5,-92 63.5,-92 63.5,-80 63.5,-80 63.5,-74 69.5,-68 75.5,-68 75.5,-68 190.5,-68 190.5,-68 196.5,-68 202.5,-74 202.5,-80 202.5,-80 202.5,-92 202.5,-92 202.5,-98 196.5,-104 190.5,-104"/>
+<text text-anchor="middle" x="133" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">gemini&#45;1.5&#45;flash</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M133,-135.66C133,-128.29 133,-119.57 133,-111.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="135.45,-111.45 133,-104.45 130.55,-111.45 135.45,-111.45"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M182.5,-36C182.5,-36 83.5,-36 83.5,-36 77.5,-36 71.5,-30 71.5,-24 71.5,-24 71.5,-12 71.5,-12 71.5,-6 77.5,0 83.5,0 83.5,0 182.5,0 182.5,0 188.5,0 194.5,-6 194.5,-12 194.5,-12 194.5,-24 194.5,-24 194.5,-30 188.5,-36 182.5,-36"/>
+<text text-anchor="middle" x="133" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">Text response</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M133,-67.66C133,-60.29 133,-51.57 133,-43.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="135.45,-43.45 133,-36.45 130.55,-43.45 135.45,-43.45"/>
+</g>
+</g>
+</svg>

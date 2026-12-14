@@ -1,0 +1,87 @@
+<svg width="341pt" height="407pt"
+ viewBox="0.00 0.00 340.72 406.72" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(27.36 379.36)">
+<title>AI Cinematic Video Prompt Generator · Data flow</title>
+<polygon fill="#f6f9fc" stroke="transparent" points="-27.36,27.36 -27.36,-379.36 313.36,-379.36 313.36,27.36 -27.36,27.36"/>
+<text text-anchor="middle" x="143" y="-335.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45">Data flow</text>
+<text text-anchor="middle" x="143" y="-317.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45"> </text>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#123454" stroke="#123454" stroke-width="1.3" d="M169,-308C169,-308 96,-308 96,-308 90,-308 84,-302 84,-296 84,-296 84,-284 84,-284 84,-278 90,-272 96,-272 96,-272 169,-272 169,-272 175,-272 181,-278 181,-284 181,-284 181,-296 181,-296 181,-302 175,-308 169,-308"/>
+<text text-anchor="middle" x="132.5" y="-286.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Text input</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M192,-240C192,-240 73,-240 73,-240 67,-240 61,-234 61,-228 61,-228 61,-216 61,-216 61,-210 67,-204 73,-204 73,-204 192,-204 192,-204 198,-204 204,-210 204,-216 204,-216 204,-228 204,-228 204,-234 198,-240 192,-240"/>
+<text text-anchor="middle" x="132.5" y="-218.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Strip whitespace</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M132.5,-271.66C132.5,-264.29 132.5,-255.57 132.5,-247.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="134.95,-247.45 132.5,-240.45 130.05,-247.45 134.95,-247.45"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#fff1d7" stroke="#dda258" stroke-width="1.3" d="M101,-172C101,-172 12,-172 12,-172 6,-172 0,-166 0,-160 0,-160 0,-148 0,-148 0,-142 6,-136 12,-136 12,-136 101,-136 101,-136 107,-136 113,-142 113,-148 113,-148 113,-160 113,-160 113,-166 107,-172 101,-172"/>
+<text text-anchor="middle" x="56.5" y="-150.6" font-family="DejaVu Sans" font-size="13.00" fill="#6e4312">Empty input</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M112.53,-203.66C103.11,-195.47 91.75,-185.62 81.74,-176.92"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="83.23,-174.96 76.33,-172.22 80.01,-178.66 83.23,-174.96"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M274,-172C274,-172 143,-172 143,-172 137,-172 131,-166 131,-160 131,-160 131,-148 131,-148 131,-142 137,-136 143,-136 143,-136 274,-136 274,-136 280,-136 286,-142 286,-148 286,-148 286,-160 286,-160 286,-166 280,-172 274,-172"/>
+<text text-anchor="middle" x="208.5" y="-150.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Scene instructions</text>
+</g>
+<!-- n1&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n1&#45;&gt;n4</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M152.47,-203.66C161.89,-195.47 173.25,-185.62 183.26,-176.92"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="184.99,-178.66 188.67,-172.22 181.77,-174.96 184.99,-178.66"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M99.5,-104C99.5,-104 13.5,-104 13.5,-104 7.5,-104 1.5,-98 1.5,-92 1.5,-92 1.5,-80 1.5,-80 1.5,-74 7.5,-68 13.5,-68 13.5,-68 99.5,-68 99.5,-68 105.5,-68 111.5,-74 111.5,-80 111.5,-80 111.5,-92 111.5,-92 111.5,-98 105.5,-104 99.5,-104"/>
+<text text-anchor="middle" x="56.5" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">Error dialog</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M56.5,-135.66C56.5,-128.29 56.5,-119.57 56.5,-111.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="58.95,-111.45 56.5,-104.45 54.05,-111.45 58.95,-111.45"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M265.5,-104C265.5,-104 151.5,-104 151.5,-104 145.5,-104 139.5,-98 139.5,-92 139.5,-92 139.5,-80 139.5,-80 139.5,-74 145.5,-68 151.5,-68 151.5,-68 265.5,-68 265.5,-68 271.5,-68 277.5,-74 277.5,-80 277.5,-80 277.5,-92 277.5,-92 277.5,-98 271.5,-104 265.5,-104"/>
+<text text-anchor="middle" x="208.5" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Remote request</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M208.5,-135.66C208.5,-128.29 208.5,-119.57 208.5,-111.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="210.95,-111.45 208.5,-104.45 206.05,-111.45 210.95,-111.45"/>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M259.5,-36C259.5,-36 157.5,-36 157.5,-36 151.5,-36 145.5,-30 145.5,-24 145.5,-24 145.5,-12 145.5,-12 145.5,-6 151.5,0 157.5,0 157.5,0 259.5,0 259.5,0 265.5,0 271.5,-6 271.5,-12 271.5,-12 271.5,-24 271.5,-24 271.5,-30 265.5,-36 259.5,-36"/>
+<text text-anchor="middle" x="208.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">Response text</text>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge6" class="edge">
+<title>n5&#45;&gt;n6</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M208.5,-67.66C208.5,-60.29 208.5,-51.57 208.5,-43.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="210.95,-43.45 208.5,-36.45 206.05,-43.45 210.95,-43.45"/>
+</g>
+</g>
+</svg>

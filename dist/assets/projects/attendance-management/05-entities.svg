@@ -1,0 +1,99 @@
+<svg width="766pt" height="271pt"
+ viewBox="0.00 0.00 766.22 270.72" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(27.36 243.36)">
+<title>Attendance Management · Entities and lookup relationships</title>
+<polygon fill="#f6f9fc" stroke="transparent" points="-27.36,27.36 -27.36,-243.36 738.86,-243.36 738.86,27.36 -27.36,27.36"/>
+<text text-anchor="middle" x="355.75" y="-199.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45">Entities and lookup relationships</text>
+<text text-anchor="middle" x="355.75" y="-181.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45"> </text>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#123454" stroke="#123454" stroke-width="1.3" d="M213.5,-172C213.5,-172 150.5,-172 150.5,-172 144.5,-172 138.5,-166 138.5,-160 138.5,-160 138.5,-148 138.5,-148 138.5,-142 144.5,-136 150.5,-136 150.5,-136 213.5,-136 213.5,-136 219.5,-136 225.5,-142 225.5,-148 225.5,-148 225.5,-160 225.5,-160 225.5,-166 219.5,-172 213.5,-172"/>
+<text text-anchor="middle" x="182" y="-150.6" font-family="DejaVu Sans" font-size="13.00" fill="white">PIN map</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M174,-104C174,-104 12,-104 12,-104 6,-104 0,-98 0,-92 0,-92 0,-80 0,-80 0,-74 6,-68 12,-68 12,-68 174,-68 174,-68 180,-68 186,-74 186,-80 186,-80 186,-92 186,-92 186,-98 180,-104 174,-104"/>
+<text text-anchor="middle" x="93" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Numeric dataset folder</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M158.62,-135.66C147.37,-127.32 133.79,-117.25 121.91,-108.44"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="123.31,-106.43 116.23,-104.22 120.39,-110.36 123.31,-106.43"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M326,-104C326,-104 216,-104 216,-104 210,-104 204,-98 204,-92 204,-92 204,-80 204,-80 204,-74 210,-68 216,-68 216,-68 326,-68 326,-68 332,-68 338,-74 338,-80 338,-80 338,-92 338,-92 338,-98 332,-104 326,-104"/>
+<text text-anchor="middle" x="271" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Reverse lookup</text>
+</g>
+<!-- n0&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n0&#45;&gt;n3</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M205.38,-135.66C216.63,-127.32 230.21,-117.25 242.09,-108.44"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="243.61,-110.36 247.77,-104.22 240.69,-106.43 243.61,-110.36"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M132.5,-36C132.5,-36 53.5,-36 53.5,-36 47.5,-36 41.5,-30 41.5,-24 41.5,-24 41.5,-12 41.5,-12 41.5,-6 47.5,0 53.5,0 53.5,0 132.5,0 132.5,0 138.5,0 144.5,-6 144.5,-12 144.5,-12 144.5,-24 144.5,-24 144.5,-30 138.5,-36 132.5,-36"/>
+<text text-anchor="middle" x="93" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">LBPH label</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M93,-67.66C93,-60.29 93,-51.57 93,-43.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="95.45,-43.45 93,-36.45 90.55,-43.45 95.45,-43.45"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M319,-36C319,-36 223,-36 223,-36 217,-36 211,-30 211,-24 211,-24 211,-12 211,-12 211,-6 217,0 223,0 223,0 319,0 319,0 325,0 331,-6 331,-12 331,-12 331,-24 331,-24 331,-30 325,-36 319,-36"/>
+<text text-anchor="middle" x="271" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">Backend CSV</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M271,-67.66C271,-60.29 271,-51.57 271,-43.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="273.45,-43.45 271,-36.45 268.55,-43.45 273.45,-43.45"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#123454" stroke="#123454" stroke-width="1.3" d="M528,-172C528,-172 378,-172 378,-172 372,-172 366,-166 366,-160 366,-160 366,-148 366,-148 366,-142 372,-136 378,-136 378,-136 528,-136 528,-136 534,-136 540,-142 540,-148 540,-148 540,-160 540,-160 540,-166 534,-172 528,-172"/>
+<text text-anchor="middle" x="453" y="-150.6" font-family="DejaVu Sans" font-size="13.00" fill="white">SQLite students • pin</text>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M537.5,-104C537.5,-104 368.5,-104 368.5,-104 362.5,-104 356.5,-98 356.5,-92 356.5,-92 356.5,-80 356.5,-80 356.5,-74 362.5,-68 368.5,-68 368.5,-68 537.5,-68 537.5,-68 543.5,-68 549.5,-74 549.5,-80 549.5,-80 549.5,-92 549.5,-92 549.5,-98 543.5,-104 537.5,-104"/>
+<text text-anchor="middle" x="453" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">SQLite attendance • pin</text>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge5" class="edge">
+<title>n5&#45;&gt;n6</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M453,-135.66C453,-128.29 453,-119.57 453,-111.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="455.45,-111.45 453,-104.45 450.55,-111.45 455.45,-111.45"/>
+</g>
+<!-- n7 -->
+<g id="node8" class="node">
+<title>n7</title>
+<path fill="#123454" stroke="#123454" stroke-width="1.3" d="M699.5,-172C699.5,-172 570.5,-172 570.5,-172 564.5,-172 558.5,-166 558.5,-160 558.5,-160 558.5,-148 558.5,-148 558.5,-142 564.5,-136 570.5,-136 570.5,-136 699.5,-136 699.5,-136 705.5,-136 711.5,-142 711.5,-148 711.5,-148 711.5,-160 711.5,-160 711.5,-166 705.5,-172 699.5,-172"/>
+<text text-anchor="middle" x="635" y="-150.6" font-family="DejaVu Sans" font-size="13.00" fill="white">SQLite login fields</text>
+</g>
+<!-- n8 -->
+<g id="node9" class="node">
+<title>n8</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M687.5,-104C687.5,-104 582.5,-104 582.5,-104 576.5,-104 570.5,-98 570.5,-92 570.5,-92 570.5,-80 570.5,-80 570.5,-74 576.5,-68 582.5,-68 582.5,-68 687.5,-68 687.5,-68 693.5,-68 699.5,-74 699.5,-80 699.5,-80 699.5,-92 699.5,-92 699.5,-98 693.5,-104 687.5,-104"/>
+<text text-anchor="middle" x="635" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">SQLite admins</text>
+</g>
+<!-- n7&#45;&gt;n8 -->
+<g id="edge6" class="edge">
+<title>n7&#45;&gt;n8</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M635,-135.66C635,-128.29 635,-119.57 635,-111.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="637.45,-111.45 635,-104.45 632.55,-111.45 637.45,-111.45"/>
+</g>
+</g>
+</svg>

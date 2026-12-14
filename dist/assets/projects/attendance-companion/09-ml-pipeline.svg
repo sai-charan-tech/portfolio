@@ -1,0 +1,99 @@
+<svg width="354pt" height="475pt"
+ viewBox="0.00 0.00 353.72 474.72" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(27.36 447.36)">
+<title>Attendance APK companion · Model and retrieval pipeline</title>
+<polygon fill="#f6f9fc" stroke="transparent" points="-27.36,27.36 -27.36,-447.36 326.36,-447.36 326.36,27.36 -27.36,27.36"/>
+<text text-anchor="middle" x="149.5" y="-403.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45">Model and retrieval pipeline</text>
+<text text-anchor="middle" x="149.5" y="-385.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45"> </text>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#123454" stroke="#123454" stroke-width="1.3" d="M145,-376C145,-376 12,-376 12,-376 6,-376 0,-370 0,-364 0,-364 0,-352 0,-352 0,-346 6,-340 12,-340 12,-340 145,-340 145,-340 151,-340 157,-346 157,-352 157,-352 157,-364 157,-364 157,-370 151,-376 145,-376"/>
+<text text-anchor="middle" x="78.5" y="-354.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Grayscale samples</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M127.5,-308C127.5,-308 29.5,-308 29.5,-308 23.5,-308 17.5,-302 17.5,-296 17.5,-296 17.5,-284 17.5,-284 17.5,-278 23.5,-272 29.5,-272 29.5,-272 127.5,-272 127.5,-272 133.5,-272 139.5,-278 139.5,-284 139.5,-284 139.5,-296 139.5,-296 139.5,-302 133.5,-308 127.5,-308"/>
+<text text-anchor="middle" x="78.5" y="-286.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">LBPH training</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M78.5,-339.66C78.5,-332.29 78.5,-323.57 78.5,-315.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="80.95,-315.45 78.5,-308.45 76.05,-315.45 80.95,-315.45"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M123,-240C123,-240 54,-240 54,-240 48,-240 42,-234 42,-228 42,-228 42,-216 42,-216 42,-210 48,-204 54,-204 54,-204 123,-204 123,-204 129,-204 135,-210 135,-216 135,-216 135,-228 135,-228 135,-234 129,-240 123,-240"/>
+<text text-anchor="middle" x="88.5" y="-218.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Classifier</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M81.13,-271.66C82.24,-264.29 83.57,-255.57 84.78,-247.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="87.23,-247.74 85.86,-240.45 82.38,-247.01 87.23,-247.74"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M222.5,-172C222.5,-172 84.5,-172 84.5,-172 78.5,-172 72.5,-166 72.5,-160 72.5,-160 72.5,-148 72.5,-148 72.5,-142 78.5,-136 84.5,-136 84.5,-136 222.5,-136 222.5,-136 228.5,-136 234.5,-142 234.5,-148 234.5,-148 234.5,-160 234.5,-160 234.5,-166 228.5,-172 222.5,-172"/>
+<text text-anchor="middle" x="153.5" y="-150.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Distance prediction</text>
+</g>
+<!-- n2&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n2&#45;&gt;n5</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M105.58,-203.66C113.43,-195.69 122.84,-186.13 131.24,-177.61"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="133.14,-179.16 136.31,-172.45 129.65,-175.72 133.14,-179.16"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#123454" stroke="#123454" stroke-width="1.3" d="M287,-308C287,-308 170,-308 170,-308 164,-308 158,-302 158,-296 158,-296 158,-284 158,-284 158,-278 164,-272 170,-272 170,-272 287,-272 287,-272 293,-272 299,-278 299,-284 299,-284 299,-296 299,-296 299,-302 293,-308 287,-308"/>
+<text text-anchor="middle" x="228.5" y="-286.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Uploaded image</text>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M276.5,-240C276.5,-240 170.5,-240 170.5,-240 164.5,-240 158.5,-234 158.5,-228 158.5,-228 158.5,-216 158.5,-216 158.5,-210 164.5,-204 170.5,-204 170.5,-204 276.5,-204 276.5,-204 282.5,-204 288.5,-210 288.5,-216 288.5,-216 288.5,-228 288.5,-228 288.5,-234 282.5,-240 276.5,-240"/>
+<text text-anchor="middle" x="223.5" y="-218.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Face detection</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge3" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M227.19,-271.66C226.63,-264.29 225.97,-255.57 225.36,-247.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="227.79,-247.25 224.82,-240.45 222.91,-247.62 227.79,-247.25"/>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge4" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M205.11,-203.66C196.58,-195.61 186.33,-185.95 177.22,-177.37"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="178.79,-175.47 172.01,-172.45 175.42,-179.04 178.79,-175.47"/>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M219,-104C219,-104 88,-104 88,-104 82,-104 76,-98 76,-92 76,-92 76,-80 76,-80 76,-74 82,-68 88,-68 88,-68 219,-68 219,-68 225,-68 231,-74 231,-80 231,-80 231,-92 231,-92 231,-98 225,-104 219,-104"/>
+<text text-anchor="middle" x="153.5" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Distance below 75</text>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge6" class="edge">
+<title>n5&#45;&gt;n6</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M153.5,-135.66C153.5,-128.29 153.5,-119.57 153.5,-111.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="155.95,-111.45 153.5,-104.45 151.05,-111.45 155.95,-111.45"/>
+</g>
+<!-- n7 -->
+<g id="node8" class="node">
+<title>n7</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M222.5,-36C222.5,-36 84.5,-36 84.5,-36 78.5,-36 72.5,-30 72.5,-24 72.5,-24 72.5,-12 72.5,-12 72.5,-6 78.5,0 84.5,0 84.5,0 222.5,0 222.5,0 228.5,0 234.5,-6 234.5,-12 234.5,-12 234.5,-24 234.5,-24 234.5,-30 228.5,-36 222.5,-36"/>
+<text text-anchor="middle" x="153.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">SQL student lookup</text>
+</g>
+<!-- n6&#45;&gt;n7 -->
+<g id="edge7" class="edge">
+<title>n6&#45;&gt;n7</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M153.5,-67.66C153.5,-60.29 153.5,-51.57 153.5,-43.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="155.95,-43.45 153.5,-36.45 151.05,-43.45 155.95,-43.45"/>
+</g>
+</g>
+</svg>

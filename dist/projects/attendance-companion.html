@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080e18">
+<title>Attendance Companion | J. Sai Charan Teja</title><meta name="description" content="I built an earlier desktop workflow for managing students and training a recognizer. A Flask service lets a phone submit attendance to a daily file.">
+<meta property="og:type" content="website"><meta property="og:title" content="Attendance Companion | J. Sai Charan Teja"><meta property="og:description" content="I built an earlier desktop workflow for managing students and training a recognizer. A Flask service lets a phone submit attendance to a daily file.">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+
+<link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/motion.css">
+<link rel="stylesheet" href="../assets/projects.css"><link rel="stylesheet" href="../assets/showcase.css">
+<script src="../assets/site.js" defer></script><script src="../assets/motion.js" defer></script><script src="../assets/labs.js" defer></script>
+</head><body class="case-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap nav-shell">
+        <a class="brand" href="../index.html#top" aria-label="Charan Teja, home"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#brand"></use></svg><span>charan<span class="brand-dot">.</span>teja</span></a>
+        <div class="nav-utilities"><button class="motion-switch" type="button" aria-label="Pause animations" title="Pause animations" hidden><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#pause"></use></svg></button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open navigation" aria-controls="primary-menu"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#menu"></use></svg></button></div>
+        <nav id="primary-menu" aria-label="Main navigation">
+          <a href="../index.html#work" data-section="work">Projects</a><a href="../index.html#coding" data-section="coding">Coding</a><a href="../index.html#about" data-section="about">About</a>
+          <a class="nav-contact" href="../index.html#contact" data-section="contact"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#mail"></use></svg>Get in touch</a>
+        </nav>
+      </div>
+    </header><main id="main" class="case-main" style="--tone:#9ed5ff">
+    <div class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="../index.html#work">Projects</a><span aria-hidden="true">/</span><span aria-current="page">Attendance Companion</span></nav></div>
+    <section class="case-hero wrap" aria-labelledby="case-title">
+      <div class="case-summary"><p class="eyebrow"><span class="signal-line" aria-hidden="true"></span>Desktop and mobile API · Earlier version</p>
+      <h1 id="case-title">Attendance Companion<span class="accent">.</span></h1><p class="case-intro">I built an earlier desktop workflow for managing students and training a recognizer. A Flask service lets a phone submit attendance to a daily file.</p>
+      <ul class="tags" aria-label="Technologies"><li>Tkinter</li><li>Flask</li><li>OpenCV</li><li>MySQL</li><li>CSV</li></ul>
+      <div class="case-nav"><a class="button primary" href="#demo"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#activity"></use></svg>Try demo</a><a href="#architecture" class="button secondary"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#layers"></use></svg>Architecture</a></div></div>
+      <div class="viewer screen-viewer" data-viewer data-wide="true">
+        <div class="viewer-label"><span>UI reconstruction</span><button class="enlarge" type="button"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#grid"></use></svg> Enlarge</button></div>
+        <div class="viewer-stage"><button type="button" class="open-visual" aria-label="Enlarge app screen"><img src="../assets/projects/attendance-companion/02-dashboard.svg" alt="Administrator workspace" fetchpriority="high"></button></div>
+        <div class="viewer-controls">
+            <select aria-label="App screen"><option value="../assets/projects/attendance-companion/02-dashboard.svg" data-note="The launcher opens student management, training, recognition and attendance windows." data-wide="true" selected>Administrator workspace</option><option value="../assets/projects/attendance-companion/03-student.svg" data-note="The student editor pairs a form with a list of registered students. Training remains a separate operation." data-wide="true">Student details</option></select>
+            <div class="pager"><button type="button" data-step="-1" aria-label="Previous app screen">Previous</button><span class="viewer-position">1 / 2</span><button type="button" data-step="1" aria-label="Next app screen">Next</button></div>
+        </div><p class="viewer-note" aria-live="polite">The launcher opens student management, training, recognition and attendance windows.</p></div>
+    </section><section class="case-demo-band" id="demo"><div class="wrap case-demo">
+        <div><p class="eyebrow">Interactive example</p><h2>Test a register entry<span class="accent">.</span></h2><p>This edition uses a 2,000 m location check and a daily CSV. Compare it with the newer MySQL visit model using a fictional student.</p></div>
+        <div class="demo-box"><noscript>Enable JavaScript to try this local example.</noscript><form class="demo-controls" id="companion-lab">
+  <label for="distance">Distance from campus centre <output id="distance-label" for="distance">1,800 m</output></label>
+  <input id="distance" name="distance" type="range" min="0" max="2500" step="50" value="1800">
+  <div class="field-pair">
+    <div><label for="entries">Visit status</label><select name="entries" id="entries"><option value="0">No entry yet</option><option value="1" selected>Arrived at 08:00</option><option value="2">Already checked out</option></select></div>
+    <div><label for="check-time">Server time</label><input id="check-time" name="time" type="time" required value="11:00"></div>
+  </div>
+  <div class="quick-times" aria-label="Example times"><button type="button" data-time="10:59">10:59</button><button type="button" data-time="11:00">11:00</button><button type="button" data-time="14:00">14:00</button><button type="button" data-time="18:00">18:00</button></div>
+  <button class="button primary" type="submit">Check CSV entry</button>
+  <div class="demo-result" role="status"><strong>Sample visit</strong><p>Change the time or distance to check a visit.</p></div>
+</form>
+</div>
+        </div></section>
+    <section class="wrap case-flow" id="architecture"><p class="eyebrow">Engineering notes</p><h2>How it works<span class="accent">.</span></h2>
+    <ol class="flow-list"><li><h3>Enroll on desktop</h3><p>The operator opens the student form and records samples. A separate training window reads the labeled images.</p></li><li><h3>Check a request</h3><p>A phone can send an image for recognition. A second request checks location, time and the student record.</p></li><li><h3>Add a row</h3><p>The service reads earlier entries, chooses a status and appends a new row before attempting any notifications.</p></li></ol>
+    <div class="deep-dive"><div class="case-essay"><h3>Design decisions</h3><p>The desktop operator needs to edit a student record while the marking service needs a fast way to append an event. This version separates MySQL student details from the daily CSV log.</p>
+    <h3>What I’d revisit</h3><p>Two requests can read the same prior row before either writes a new one. Moving the daily constraint into a database transaction would give the service a stronger concurrency guarantee.</p></div>
+    <div class="viewer diagram-viewer" data-viewer data-wide="false">
+        <div class="viewer-label"><span>System design</span><button class="enlarge" type="button"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#grid"></use></svg> Enlarge</button></div>
+        <div class="viewer-stage"><button type="button" class="open-visual" aria-label="Enlarge architecture diagram"><img src="../assets/projects/attendance-companion/01-system.svg" alt="System architecture" loading="lazy"></button></div>
+        <div class="viewer-controls">
+            <select aria-label="Architecture diagram"><option value="../assets/projects/attendance-companion/01-system.svg" data-note="" data-wide="false" selected>System architecture</option><option value="../assets/projects/attendance-companion/02-frontend.svg" data-note="" data-wide="false">Interface components</option><option value="../assets/projects/attendance-companion/03-backend.svg" data-note="" data-wide="false">Service components</option><option value="../assets/projects/attendance-companion/04-data-flow.svg" data-note="" data-wide="false">Data flow</option><option value="../assets/projects/attendance-companion/05-entities.svg" data-note="" data-wide="false">Data relationships</option><option value="../assets/projects/attendance-companion/06-request.svg" data-note="" data-wide="false">Request sequence</option><option value="../assets/projects/attendance-companion/07-authentication.svg" data-note="" data-wide="false">Sign-in flow</option><option value="../assets/projects/attendance-companion/08-navigation.svg" data-note="" data-wide="false">Navigation</option><option value="../assets/projects/attendance-companion/09-ml-pipeline.svg" data-note="" data-wide="false">Processing pipeline</option><option value="../assets/projects/attendance-companion/10-deployment.svg" data-note="" data-wide="false">Deployment model</option></select>
+            <div class="pager"><button type="button" data-step="-1" aria-label="Previous architecture diagram">Previous</button><span class="viewer-position">1 / 10</span><button type="button" data-step="1" aria-label="Next architecture diagram">Next</button></div>
+        </div></div></div></section>
+    <nav class="wrap case-more" aria-label="Other case studies"><h2>More projects</h2><div><a href="smart-attendance.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#book"></use></svg> Smart Attendance</a><a href="attendance-management.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#book"></use></svg> Attendance Management</a><a href="ai-customer-support.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#book"></use></svg> AI Customer Support</a></div></nav>
+    <dialog id="lightbox" aria-labelledby="lightbox-title"><div class="lightbox-bar"><strong id="lightbox-title"></strong><button type="button" id="zoom" aria-pressed="false">Actual size</button><button class="close-visual" type="button" aria-label="Close image"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#x"></use></svg></button></div>
+    <div class="lightbox-viewport"><img alt=""></div><div class="pager"><button type="button" data-step="-1">Previous</button><span class="viewer-position"></span><button type="button" data-step="1">Next</button></div></dialog>
+    </main><footer class="footer"><div class="wrap footer-row"><span>© 2026 Janagama Sai Charan Teja</span><a href="../index.html#top">Back to portfolio top</a></div></footer></body></html>

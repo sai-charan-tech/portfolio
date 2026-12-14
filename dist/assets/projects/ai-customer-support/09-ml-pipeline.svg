@@ -1,0 +1,153 @@
+<svg width="450pt" height="611pt"
+ viewBox="0.00 0.00 449.72 610.72" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(27.36 583.36)">
+<title>OmniSupport • AI Customer Support · Model and retrieval pipeline</title>
+<polygon fill="#f6f9fc" stroke="transparent" points="-27.36,27.36 -27.36,-583.36 422.36,-583.36 422.36,27.36 -27.36,27.36"/>
+<text text-anchor="middle" x="197.5" y="-539.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45">Model and retrieval pipeline</text>
+<text text-anchor="middle" x="197.5" y="-521.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45"> </text>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#123454" stroke="#123454" stroke-width="1.3" d="M135.5,-512C135.5,-512 57.5,-512 57.5,-512 51.5,-512 45.5,-506 45.5,-500 45.5,-500 45.5,-488 45.5,-488 45.5,-482 51.5,-476 57.5,-476 57.5,-476 135.5,-476 135.5,-476 141.5,-476 147.5,-482 147.5,-488 147.5,-488 147.5,-500 147.5,-500 147.5,-506 141.5,-512 135.5,-512"/>
+<text text-anchor="middle" x="96.5" y="-490.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Policy files</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M177.5,-444C177.5,-444 15.5,-444 15.5,-444 9.5,-444 3.5,-438 3.5,-432 3.5,-432 3.5,-420 3.5,-420 3.5,-414 9.5,-408 15.5,-408 15.5,-408 177.5,-408 177.5,-408 183.5,-408 189.5,-414 189.5,-420 189.5,-420 189.5,-432 189.5,-432 189.5,-438 183.5,-444 177.5,-444"/>
+<text text-anchor="middle" x="96.5" y="-422.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Chunk and deduplicate</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M96.5,-475.66C96.5,-468.29 96.5,-459.57 96.5,-451.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="98.95,-451.45 96.5,-444.45 94.05,-451.45 98.95,-451.45"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M181,-376C181,-376 12,-376 12,-376 6,-376 0,-370 0,-364 0,-364 0,-352 0,-352 0,-346 6,-340 12,-340 12,-340 181,-340 181,-340 187,-340 193,-346 193,-352 193,-352 193,-364 193,-364 193,-370 187,-376 181,-376"/>
+<text text-anchor="middle" x="96.5" y="-354.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Normalized embeddings</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M96.5,-407.66C96.5,-400.29 96.5,-391.57 96.5,-383.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="98.95,-383.45 96.5,-376.45 94.05,-383.45 98.95,-383.45"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M118.5,-308C118.5,-308 74.5,-308 74.5,-308 68.5,-308 62.5,-302 62.5,-296 62.5,-296 62.5,-284 62.5,-284 62.5,-278 68.5,-272 74.5,-272 74.5,-272 118.5,-272 118.5,-272 124.5,-272 130.5,-278 130.5,-284 130.5,-284 130.5,-296 130.5,-296 130.5,-302 124.5,-308 118.5,-308"/>
+<text text-anchor="middle" x="96.5" y="-286.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">FAISS</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M96.5,-339.66C96.5,-332.29 96.5,-323.57 96.5,-315.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="98.95,-315.45 96.5,-308.45 94.05,-315.45 98.95,-315.45"/>
+</g>
+<!-- n8 -->
+<g id="node9" class="node">
+<title>n8</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M195.5,-240C195.5,-240 95.5,-240 95.5,-240 89.5,-240 83.5,-234 83.5,-228 83.5,-228 83.5,-216 83.5,-216 83.5,-210 89.5,-204 95.5,-204 95.5,-204 195.5,-204 195.5,-204 201.5,-204 207.5,-210 207.5,-216 207.5,-216 207.5,-228 207.5,-228 207.5,-234 201.5,-240 195.5,-240"/>
+<text text-anchor="middle" x="145.5" y="-218.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Vector search</text>
+</g>
+<!-- n3&#45;&gt;n8 -->
+<g id="edge9" class="edge">
+<title>n3&#45;&gt;n8</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M109.37,-271.66C115.18,-263.84 122.12,-254.49 128.36,-246.09"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="130.34,-247.53 132.54,-240.45 126.4,-244.61 130.34,-247.53"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#123454" stroke="#123454" stroke-width="1.3" d="M291.5,-376C291.5,-376 243.5,-376 243.5,-376 237.5,-376 231.5,-370 231.5,-364 231.5,-364 231.5,-352 231.5,-352 231.5,-346 237.5,-340 243.5,-340 243.5,-340 291.5,-340 291.5,-340 297.5,-340 303.5,-346 303.5,-352 303.5,-352 303.5,-364 303.5,-364 303.5,-370 297.5,-376 291.5,-376"/>
+<text text-anchor="middle" x="267.5" y="-354.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Query</text>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M376.5,-308C376.5,-308 198.5,-308 198.5,-308 192.5,-308 186.5,-302 186.5,-296 186.5,-296 186.5,-284 186.5,-284 186.5,-278 192.5,-272 198.5,-272 198.5,-272 376.5,-272 376.5,-272 382.5,-272 388.5,-278 388.5,-284 388.5,-284 388.5,-296 388.5,-296 388.5,-302 382.5,-308 376.5,-308"/>
+<text text-anchor="middle" x="287.5" y="-286.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Intent and account scope</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge4" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M272.75,-339.66C274.99,-332.29 277.63,-323.57 280.06,-315.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="282.53,-315.86 282.21,-308.45 277.84,-314.44 282.53,-315.86"/>
+</g>
+<!-- n4&#45;&gt;n8 -->
+<g id="edge7" class="edge">
+<title>n4&#45;&gt;n8</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M231.5,-344.43C213.2,-336.46 191.87,-324.51 177.5,-308 162.42,-290.67 154.14,-265.55 149.81,-247.1"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="152.17,-246.46 148.28,-240.15 147.39,-247.51 152.17,-246.46"/>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M337,-240C337,-240 238,-240 238,-240 232,-240 226,-234 226,-228 226,-228 226,-216 226,-216 226,-210 232,-204 238,-204 238,-204 337,-204 337,-204 343,-204 349,-210 349,-216 349,-216 349,-228 349,-228 349,-234 343,-240 337,-240"/>
+<text text-anchor="middle" x="287.5" y="-218.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">SQL evidence</text>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge5" class="edge">
+<title>n5&#45;&gt;n6</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M287.5,-271.66C287.5,-264.29 287.5,-255.57 287.5,-247.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="289.95,-247.45 287.5,-240.45 285.05,-247.45 289.95,-247.45"/>
+</g>
+<!-- n7 -->
+<g id="node8" class="node">
+<title>n7</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M261.5,-172C261.5,-172 171.5,-172 171.5,-172 165.5,-172 159.5,-166 159.5,-160 159.5,-160 159.5,-148 159.5,-148 159.5,-142 165.5,-136 171.5,-136 171.5,-136 261.5,-136 261.5,-136 267.5,-136 273.5,-142 273.5,-148 273.5,-148 273.5,-160 273.5,-160 273.5,-166 267.5,-172 261.5,-172"/>
+<text text-anchor="middle" x="216.5" y="-150.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Turn context</text>
+</g>
+<!-- n6&#45;&gt;n7 -->
+<g id="edge6" class="edge">
+<title>n6&#45;&gt;n7</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M268.85,-203.66C260.19,-195.61 249.8,-185.95 240.56,-177.37"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="242.07,-175.43 235.28,-172.45 238.74,-179.01 242.07,-175.43"/>
+</g>
+<!-- n9 -->
+<g id="node10" class="node">
+<title>n9</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M190,-104C190,-104 61,-104 61,-104 55,-104 49,-98 49,-92 49,-92 49,-80 49,-80 49,-74 55,-68 61,-68 61,-68 190,-68 190,-68 196,-68 202,-74 202,-80 202,-80 202,-92 202,-92 202,-98 196,-104 190,-104"/>
+<text text-anchor="middle" x="125.5" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Gemini or fallback</text>
+</g>
+<!-- n7&#45;&gt;n9 -->
+<g id="edge10" class="edge">
+<title>n7&#45;&gt;n9</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M192.59,-135.66C181.1,-127.32 167.21,-117.25 155.06,-108.44"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="156.35,-106.35 149.25,-104.22 153.48,-110.32 156.35,-106.35"/>
+</g>
+<!-- n11 -->
+<g id="node12" class="node">
+<title>n11</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M383,-104C383,-104 232,-104 232,-104 226,-104 220,-98 220,-92 220,-92 220,-80 220,-80 220,-74 226,-68 232,-68 232,-68 383,-68 383,-68 389,-68 395,-74 395,-80 395,-80 395,-92 395,-92 395,-98 389,-104 383,-104"/>
+<text text-anchor="middle" x="307.5" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">Escalation evaluation</text>
+</g>
+<!-- n7&#45;&gt;n11 -->
+<g id="edge12" class="edge">
+<title>n7&#45;&gt;n11</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M240.41,-135.66C251.9,-127.32 265.79,-117.25 277.94,-108.44"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="279.52,-110.32 283.75,-104.22 276.65,-106.35 279.52,-110.32"/>
+</g>
+<!-- n8&#45;&gt;n7 -->
+<g id="edge8" class="edge">
+<title>n8&#45;&gt;n7</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M164.15,-203.66C172.81,-195.61 183.2,-185.95 192.44,-177.37"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="194.26,-179.01 197.72,-172.45 190.93,-175.43 194.26,-179.01"/>
+</g>
+<!-- n10 -->
+<g id="node11" class="node">
+<title>n10</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M148,-36C148,-36 103,-36 103,-36 97,-36 91,-30 91,-24 91,-24 91,-12 91,-12 91,-6 97,0 103,0 103,0 148,0 148,0 154,0 160,-6 160,-12 160,-12 160,-24 160,-24 160,-30 154,-36 148,-36"/>
+<text text-anchor="middle" x="125.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">Reply</text>
+</g>
+<!-- n9&#45;&gt;n10 -->
+<g id="edge11" class="edge">
+<title>n9&#45;&gt;n10</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M125.5,-67.66C125.5,-60.29 125.5,-51.57 125.5,-43.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="127.95,-43.45 125.5,-36.45 123.05,-43.45 127.95,-43.45"/>
+</g>
+</g>
+</svg>

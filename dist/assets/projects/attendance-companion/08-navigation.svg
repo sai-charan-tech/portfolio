@@ -1,0 +1,87 @@
+<svg width="691pt" height="271pt"
+ viewBox="0.00 0.00 690.72 270.72" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(27.36 243.36)">
+<title>Attendance APK companion · Screen navigation</title>
+<polygon fill="#f6f9fc" stroke="transparent" points="-27.36,27.36 -27.36,-243.36 663.36,-243.36 663.36,27.36 -27.36,27.36"/>
+<text text-anchor="middle" x="318" y="-199.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45">Screen navigation</text>
+<text text-anchor="middle" x="318" y="-181.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45"> </text>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#123454" stroke="#123454" stroke-width="1.3" d="M344.5,-172C344.5,-172 282.5,-172 282.5,-172 276.5,-172 270.5,-166 270.5,-160 270.5,-160 270.5,-148 270.5,-148 270.5,-142 276.5,-136 282.5,-136 282.5,-136 344.5,-136 344.5,-136 350.5,-136 356.5,-142 356.5,-148 356.5,-148 356.5,-160 356.5,-160 356.5,-166 350.5,-172 344.5,-172"/>
+<text text-anchor="middle" x="313.5" y="-150.6" font-family="DejaVu Sans" font-size="13.00" fill="white">main.py</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M165,-104C165,-104 12,-104 12,-104 6,-104 0,-98 0,-92 0,-92 0,-80 0,-80 0,-74 6,-68 12,-68 12,-68 165,-68 165,-68 171,-68 177,-74 177,-80 177,-80 177,-92 177,-92 177,-98 171,-104 165,-104"/>
+<text text-anchor="middle" x="88.5" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Student management</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M270.38,-140.35C237.35,-130.66 191.22,-117.13 153.68,-106.12"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="154.19,-103.71 146.78,-104.1 152.81,-108.42 154.19,-103.71"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M282,-104C282,-104 207,-104 207,-104 201,-104 195,-98 195,-92 195,-92 195,-80 195,-80 195,-74 201,-68 207,-68 207,-68 282,-68 282,-68 288,-68 294,-74 294,-80 294,-80 294,-92 294,-92 294,-98 288,-104 282,-104"/>
+<text text-anchor="middle" x="244.5" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">Train data</text>
+</g>
+<!-- n0&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n0&#45;&gt;n3</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M295.37,-135.66C286.96,-127.61 276.86,-117.95 267.88,-109.37"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="269.5,-107.52 262.75,-104.45 266.11,-111.06 269.5,-107.52"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M442.5,-104C442.5,-104 324.5,-104 324.5,-104 318.5,-104 312.5,-98 312.5,-92 312.5,-92 312.5,-80 312.5,-80 312.5,-74 318.5,-68 324.5,-68 324.5,-68 442.5,-68 442.5,-68 448.5,-68 454.5,-74 454.5,-80 454.5,-80 454.5,-92 454.5,-92 454.5,-98 448.5,-104 442.5,-104"/>
+<text text-anchor="middle" x="383.5" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">Face recognition</text>
+</g>
+<!-- n0&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n0&#45;&gt;n4</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M331.89,-135.66C340.42,-127.61 350.67,-117.95 359.78,-109.37"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="361.58,-111.04 364.99,-104.45 358.21,-107.47 361.58,-111.04"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M624,-104C624,-104 485,-104 485,-104 479,-104 473,-98 473,-92 473,-92 473,-80 473,-80 473,-74 479,-68 485,-68 485,-68 624,-68 624,-68 630,-68 636,-74 636,-80 636,-80 636,-92 636,-92 636,-98 630,-104 624,-104"/>
+<text text-anchor="middle" x="554.5" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Attendance records</text>
+</g>
+<!-- n0&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n0&#45;&gt;n5</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M356.59,-141.2C392.37,-131.4 443.94,-117.28 485.47,-105.9"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="486.21,-108.24 492.31,-104.03 484.91,-103.52 486.21,-108.24"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M145.5,-36C145.5,-36 31.5,-36 31.5,-36 25.5,-36 19.5,-30 19.5,-24 19.5,-24 19.5,-12 19.5,-12 19.5,-6 25.5,0 31.5,0 31.5,0 145.5,0 145.5,0 151.5,0 157.5,-6 157.5,-12 157.5,-12 157.5,-24 157.5,-24 157.5,-30 151.5,-36 145.5,-36"/>
+<text text-anchor="middle" x="88.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">Sample capture</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M88.5,-67.66C88.5,-60.29 88.5,-51.57 88.5,-43.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="90.95,-43.45 88.5,-36.45 86.05,-43.45 90.95,-43.45"/>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M595,-36C595,-36 514,-36 514,-36 508,-36 502,-30 502,-24 502,-24 502,-12 502,-12 502,-6 508,0 514,0 514,0 595,0 595,0 601,0 607,-6 607,-12 607,-12 607,-24 607,-24 607,-30 601,-36 595,-36"/>
+<text text-anchor="middle" x="554.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">CSV export</text>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge6" class="edge">
+<title>n5&#45;&gt;n6</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M554.5,-67.66C554.5,-60.29 554.5,-51.57 554.5,-43.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="556.95,-43.45 554.5,-36.45 552.05,-43.45 556.95,-43.45"/>
+</g>
+</g>
+</svg>

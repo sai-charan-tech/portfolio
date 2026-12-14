@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080e18">
+<title>Attendance Management | J. Sai Charan Teja</title><meta name="description" content="This project combines a local administration window with a separate service for registration, training, recognition and reports.">
+<meta property="og:type" content="website"><meta property="og:title" content="Attendance Management | J. Sai Charan Teja"><meta property="og:description" content="This project combines a local administration window with a separate service for registration, training, recognition and reports.">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+
+<link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/motion.css">
+<link rel="stylesheet" href="../assets/projects.css"><link rel="stylesheet" href="../assets/showcase.css">
+<script src="../assets/site.js" defer></script><script src="../assets/motion.js" defer></script><script src="../assets/labs.js" defer></script>
+</head><body class="case-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap nav-shell">
+        <a class="brand" href="../index.html#top" aria-label="Charan Teja, home"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#brand"></use></svg><span>charan<span class="brand-dot">.</span>teja</span></a>
+        <div class="nav-utilities"><button class="motion-switch" type="button" aria-label="Pause animations" title="Pause animations" hidden><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#pause"></use></svg></button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open navigation" aria-controls="primary-menu"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#menu"></use></svg></button></div>
+        <nav id="primary-menu" aria-label="Main navigation">
+          <a href="../index.html#work" data-section="work">Projects</a><a href="../index.html#coding" data-section="coding">Coding</a><a href="../index.html#about" data-section="about">About</a>
+          <a class="nav-contact" href="../index.html#contact" data-section="contact"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#mail"></use></svg>Get in touch</a>
+        </nav>
+      </div>
+    </header><main id="main" class="case-main" style="--tone:#98ddbd">
+    <div class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="../index.html#work">Projects</a><span aria-hidden="true">/</span><span aria-current="page">Attendance Management</span></nav></div>
+    <section class="case-hero wrap" aria-labelledby="case-title">
+      <div class="case-summary"><p class="eyebrow"><span class="signal-line" aria-hidden="true"></span>Desktop application · Earlier version</p>
+      <h1 id="case-title">Attendance Management<span class="accent">.</span></h1><p class="case-intro">This project combines a local administration window with a separate service for registration, training, recognition and reports.</p>
+      <ul class="tags" aria-label="Technologies"><li>Python</li><li>Tkinter</li><li>Flask</li><li>OpenCV</li><li>MySQL</li><li>CSV</li></ul>
+      <div class="case-nav"><a class="button primary" href="#demo"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#activity"></use></svg>Try demo</a><a href="#architecture" class="button secondary"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#layers"></use></svg>Architecture</a></div></div>
+      <div class="viewer screen-viewer" data-viewer data-wide="true">
+        <div class="viewer-label"><span>UI reconstruction</span><button class="enlarge" type="button"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#grid"></use></svg> Enlarge</button></div>
+        <div class="viewer-stage"><button type="button" class="open-visual" aria-label="Enlarge app screen"><img src="../assets/projects/attendance-management/02-dashboard.svg" alt="Administrator workspace" fetchpriority="high"></button></div>
+        <div class="viewer-controls">
+            <select aria-label="App screen"><option value="../assets/projects/attendance-management/01-login.svg" data-note="The local login opens the desktop dashboard independently of the Flask service." data-wide="true">Local login</option><option value="../assets/projects/attendance-management/02-dashboard.svg" data-note="The launcher separates student editing, model training and attendance reports." data-wide="true" selected>Administrator workspace</option><option value="../assets/projects/attendance-management/03-student.svg" data-note="The editor combines enrollment fields with a list of students and a sample capture action." data-wide="true">Student details</option></select>
+            <div class="pager"><button type="button" data-step="-1" aria-label="Previous app screen">Previous</button><span class="viewer-position">2 / 3</span><button type="button" data-step="1" aria-label="Next app screen">Next</button></div>
+        </div><p class="viewer-note" aria-live="polite">The launcher separates student editing, model training and attendance reports.</p></div>
+    </section><section class="case-demo-band" id="demo"><div class="wrap case-demo">
+        <div><p class="eyebrow">Interactive example</p><h2>Build a sample register<span class="accent">.</span></h2><p>Choose a fictional classifier result and append it to an in-memory register. Try the same label twice to see why duplicate handling matters.</p></div>
+        <div class="demo-box"><noscript>Enable JavaScript to try this local example.</noscript><form class="demo-controls" id="register-lab">
+  <label for="label-select">Recognition result</label>
+  <select id="label-select" name="identity"><option value="DEMO-A">Label 1 · DEMO-A</option><option value="DEMO-B">Label 2 · DEMO-B</option><option value="">No matching label</option></select>
+  <div class="between-line"><button type="submit" class="button primary">Record sample</button><button class="plain-btn" type="reset">Clear register</button></div>
+  <table class="log-table"><thead><tr><th>PIN</th><th>Date</th><th>Time</th></tr></thead><tbody></tbody></table>
+  <div class="demo-result" role="status"><strong>No records yet</strong><p>These sample records stay in the current page.</p></div>
+</form>
+</div>
+        </div></section>
+    <section class="wrap case-flow" id="architecture"><p class="eyebrow">Engineering notes</p><h2>How it works<span class="accent">.</span></h2>
+    <ol class="flow-list"><li><h3>Map the PIN</h3><p>The registration service assigns a numeric label to each PIN and creates a folder for training samples.</p></li><li><h3>Resolve the prediction</h3><p>A recognition request produces a numeric label. The service searches the saved mapping to recover the PIN.</p></li><li><h3>Write the log</h3><p>Each matched call appends a PIN, date and time to a CSV file. The desktop path has its own editing and export controls.</p></li></ol>
+    <div class="deep-dive"><div class="case-essay"><h3>Design decisions</h3><p>The face classifier returns an integer, but a student PIN can also contain letters. A small mapping file links the two without forcing the classifier to understand an institutional identifier.</p>
+    <h3>What I’d revisit</h3><p>This service can append the same student more than once. The richer attendance project adds separate checks before it writes a visit. The desktop administrator client also refers to an upload route missing from this server.</p></div>
+    <div class="viewer diagram-viewer" data-viewer data-wide="false">
+        <div class="viewer-label"><span>System design</span><button class="enlarge" type="button"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#grid"></use></svg> Enlarge</button></div>
+        <div class="viewer-stage"><button type="button" class="open-visual" aria-label="Enlarge architecture diagram"><img src="../assets/projects/attendance-management/01-system.svg" alt="System architecture" loading="lazy"></button></div>
+        <div class="viewer-controls">
+            <select aria-label="Architecture diagram"><option value="../assets/projects/attendance-management/01-system.svg" data-note="" data-wide="false" selected>System architecture</option><option value="../assets/projects/attendance-management/02-frontend.svg" data-note="" data-wide="false">Interface components</option><option value="../assets/projects/attendance-management/03-backend.svg" data-note="" data-wide="false">Service components</option><option value="../assets/projects/attendance-management/04-data-flow.svg" data-note="" data-wide="false">Data flow</option><option value="../assets/projects/attendance-management/05-entities.svg" data-note="" data-wide="false">Data relationships</option><option value="../assets/projects/attendance-management/06-request.svg" data-note="" data-wide="false">Request sequence</option><option value="../assets/projects/attendance-management/07-authentication.svg" data-note="" data-wide="false">Sign-in flow</option><option value="../assets/projects/attendance-management/08-navigation.svg" data-note="" data-wide="false">Navigation</option><option value="../assets/projects/attendance-management/09-ml-pipeline.svg" data-note="" data-wide="false">Processing pipeline</option><option value="../assets/projects/attendance-management/10-deployment.svg" data-note="" data-wide="false">Deployment model</option></select>
+            <div class="pager"><button type="button" data-step="-1" aria-label="Previous architecture diagram">Previous</button><span class="viewer-position">1 / 10</span><button type="button" data-step="1" aria-label="Next architecture diagram">Next</button></div>
+        </div></div></div></section>
+    <nav class="wrap case-more" aria-label="Other case studies"><h2>More projects</h2><div><a href="smart-attendance.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#book"></use></svg> Smart Attendance</a><a href="attendance-companion.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#book"></use></svg> Attendance Companion</a><a href="ai-customer-support.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#book"></use></svg> AI Customer Support</a></div></nav>
+    <dialog id="lightbox" aria-labelledby="lightbox-title"><div class="lightbox-bar"><strong id="lightbox-title"></strong><button type="button" id="zoom" aria-pressed="false">Actual size</button><button class="close-visual" type="button" aria-label="Close image"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#x"></use></svg></button></div>
+    <div class="lightbox-viewport"><img alt=""></div><div class="pager"><button type="button" data-step="-1">Previous</button><span class="viewer-position"></span><button type="button" data-step="1">Next</button></div></dialog>
+    </main><footer class="footer"><div class="wrap footer-row"><span>© 2026 Janagama Sai Charan Teja</span><a href="../index.html#top">Back to portfolio top</a></div></footer></body></html>

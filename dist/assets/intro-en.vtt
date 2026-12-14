@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.240 --> 00:00:02.430
+Hi, I’m Sai Charan Teja,
+
+00:00:02.430 --> 00:00:05.080
+a computer science student in Hyderabad.
+
+00:00:05.080 --> 00:00:07.365
+Welcome to my portfolio.
+
+00:00:07.725 --> 00:00:11.330
+I built Smart Attendance to combine face recognition
+
+00:00:11.330 --> 00:00:14.770
+with campus check-ins, on desktop and Android.
+
+00:00:15.130 --> 00:00:17.190
+For my security camera,
+
+00:00:17.190 --> 00:00:20.410
+I connected an Android phone to a Python service
+
+00:00:20.410 --> 00:00:22.740
+that decides when to send an alert.
+
+00:00:23.100 --> 00:00:26.270
+Java is my main language for problem solving.
+
+00:00:26.270 --> 00:00:28.890
+Now I’m exploring how AI agents
+
+00:00:28.890 --> 00:00:32.925
+can find the right source before answering a question.
+
+00:00:33.285 --> 00:00:36.090
+Pick a project below and try a demo.
+
+00:00:36.090 --> 00:00:38.110
+Thanks for stopping by.

@@ -1,0 +1,75 @@
+<svg width="546pt" height="271pt"
+ viewBox="0.00 0.00 545.72 270.72" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(27.36 243.36)">
+<title>Attendance Management · Interface components</title>
+<polygon fill="#f6f9fc" stroke="transparent" points="-27.36,27.36 -27.36,-243.36 518.36,-243.36 518.36,27.36 -27.36,27.36"/>
+<text text-anchor="middle" x="245.5" y="-199.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45">Interface components</text>
+<text text-anchor="middle" x="245.5" y="-181.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45"> </text>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#123454" stroke="#123454" stroke-width="1.3" d="M240.5,-172C240.5,-172 142.5,-172 142.5,-172 136.5,-172 130.5,-166 130.5,-160 130.5,-160 130.5,-148 130.5,-148 130.5,-142 136.5,-136 142.5,-136 142.5,-136 240.5,-136 240.5,-136 246.5,-136 252.5,-142 252.5,-148 252.5,-148 252.5,-160 252.5,-160 252.5,-166 246.5,-172 240.5,-172"/>
+<text text-anchor="middle" x="191.5" y="-150.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Login window</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M248.5,-104C248.5,-104 134.5,-104 134.5,-104 128.5,-104 122.5,-98 122.5,-92 122.5,-92 122.5,-80 122.5,-80 122.5,-74 128.5,-68 134.5,-68 134.5,-68 248.5,-68 248.5,-68 254.5,-68 260.5,-74 260.5,-80 260.5,-80 260.5,-92 260.5,-92 260.5,-98 254.5,-104 248.5,-104"/>
+<text text-anchor="middle" x="191.5" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Main dashboard</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M191.5,-135.66C191.5,-128.29 191.5,-119.57 191.5,-111.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="193.95,-111.45 191.5,-104.45 189.05,-111.45 193.95,-111.45"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M79,-36C79,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 79,0 79,0 85,0 91,-6 91,-12 91,-12 91,-24 91,-24 91,-30 85,-36 79,-36"/>
+<text text-anchor="middle" x="45.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">Students</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M153.52,-67.83C134,-59.01 110.11,-48.21 89.76,-39.01"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="90.68,-36.73 83.29,-36.08 88.66,-41.2 90.68,-36.73"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M161.5,-36C161.5,-36 121.5,-36 121.5,-36 115.5,-36 109.5,-30 109.5,-24 109.5,-24 109.5,-12 109.5,-12 109.5,-6 115.5,0 121.5,0 121.5,0 161.5,0 161.5,0 167.5,0 173.5,-6 173.5,-12 173.5,-12 173.5,-24 173.5,-24 173.5,-30 167.5,-36 161.5,-36"/>
+<text text-anchor="middle" x="141.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">Train</text>
+</g>
+<!-- n1&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n1&#45;&gt;n3</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M178.36,-67.66C172.44,-59.84 165.36,-50.49 158.99,-42.09"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="160.9,-40.55 154.72,-36.45 157,-43.51 160.9,-40.55"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M279.5,-36C279.5,-36 203.5,-36 203.5,-36 197.5,-36 191.5,-30 191.5,-24 191.5,-24 191.5,-12 191.5,-12 191.5,-6 197.5,0 203.5,0 203.5,0 279.5,0 279.5,0 285.5,0 291.5,-6 291.5,-12 291.5,-12 291.5,-24 291.5,-24 291.5,-30 285.5,-36 279.5,-36"/>
+<text text-anchor="middle" x="241.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">Recognize</text>
+</g>
+<!-- n1&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n1&#45;&gt;n4</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M204.64,-67.66C210.56,-59.84 217.64,-50.49 224.01,-42.09"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="226,-43.51 228.28,-36.45 222.1,-40.55 226,-43.51"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M479,-36C479,-36 322,-36 322,-36 316,-36 310,-30 310,-24 310,-24 310,-12 310,-12 310,-6 316,0 322,0 322,0 479,0 479,0 485,0 491,-6 491,-12 491,-12 491,-24 491,-24 491,-30 485,-36 479,-36"/>
+<text text-anchor="middle" x="400.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">CSV and email reports</text>
+</g>
+<!-- n1&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n1&#45;&gt;n5</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M245.59,-67.92C274.37,-58.83 309.85,-47.63 339.6,-38.23"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="340.69,-40.46 346.63,-36.01 339.22,-35.78 340.69,-40.46"/>
+</g>
+</g>
+</svg>

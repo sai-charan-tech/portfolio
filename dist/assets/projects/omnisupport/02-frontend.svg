@@ -1,0 +1,93 @@
+<svg width="523pt" height="407pt"
+ viewBox="0.00 0.00 523.22 406.72" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(27.36 379.36)">
+<title>OmniSupport • dashboard prototype · Interface components</title>
+<polygon fill="#f6f9fc" stroke="transparent" points="-27.36,27.36 -27.36,-379.36 495.86,-379.36 495.86,27.36 -27.36,27.36"/>
+<text text-anchor="middle" x="234.25" y="-335.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45">Interface components</text>
+<text text-anchor="middle" x="234.25" y="-317.2" font-family="DejaVu Sans Bold" font-size="16.00" fill="#102f45"> </text>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#123454" stroke="#123454" stroke-width="1.3" d="M130,-308C130,-308 33,-308 33,-308 27,-308 21,-302 21,-296 21,-296 21,-284 21,-284 21,-278 27,-272 33,-272 33,-272 130,-272 130,-272 136,-272 142,-278 142,-284 142,-284 142,-296 142,-296 142,-302 136,-308 130,-308"/>
+<text text-anchor="middle" x="81.5" y="-286.6" font-family="DejaVu Sans" font-size="13.00" fill="white">activity_main</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M151,-240C151,-240 12,-240 12,-240 6,-240 0,-234 0,-228 0,-228 0,-216 0,-216 0,-210 6,-204 12,-204 12,-204 151,-204 151,-204 157,-204 163,-210 163,-216 163,-216 163,-228 163,-228 163,-234 157,-240 151,-240"/>
+<text text-anchor="middle" x="81.5" y="-218.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">Fragment container</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M81.5,-271.66C81.5,-264.29 81.5,-255.57 81.5,-247.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="83.95,-247.45 81.5,-240.45 79.05,-247.45 83.95,-247.45"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#123454" stroke="#123454" stroke-width="1.3" d="M328.5,-308C328.5,-308 190.5,-308 190.5,-308 184.5,-308 178.5,-302 178.5,-296 178.5,-296 178.5,-284 178.5,-284 178.5,-278 184.5,-272 190.5,-272 190.5,-272 328.5,-272 328.5,-272 334.5,-272 340.5,-278 340.5,-284 340.5,-284 340.5,-296 340.5,-296 340.5,-302 334.5,-308 328.5,-308"/>
+<text text-anchor="middle" x="259.5" y="-286.6" font-family="DejaVu Sans" font-size="13.00" fill="white">MainActivity source</text>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M325.5,-240C325.5,-240 193.5,-240 193.5,-240 187.5,-240 181.5,-234 181.5,-228 181.5,-228 181.5,-216 181.5,-216 181.5,-210 187.5,-204 193.5,-204 193.5,-204 325.5,-204 325.5,-204 331.5,-204 337.5,-210 337.5,-216 337.5,-216 337.5,-228 337.5,-228 337.5,-234 331.5,-240 325.5,-240"/>
+<text text-anchor="middle" x="259.5" y="-218.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Bottom navigation</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge2" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M259.5,-271.66C259.5,-264.29 259.5,-255.57 259.5,-247.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="261.95,-247.45 259.5,-240.45 257.05,-247.45 261.95,-247.45"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M339.5,-172C339.5,-172 179.5,-172 179.5,-172 173.5,-172 167.5,-166 167.5,-160 167.5,-160 167.5,-148 167.5,-148 167.5,-142 173.5,-136 179.5,-136 179.5,-136 339.5,-136 339.5,-136 345.5,-136 351.5,-142 351.5,-148 351.5,-148 351.5,-160 351.5,-160 351.5,-166 345.5,-172 339.5,-172"/>
+<text text-anchor="middle" x="259.5" y="-150.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Fragment replacement</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge3" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M259.5,-203.66C259.5,-196.29 259.5,-187.57 259.5,-179.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="261.95,-179.45 259.5,-172.45 257.05,-179.45 261.95,-179.45"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="white" stroke="#8fb1c2" stroke-width="1.3" d="M228,-104C228,-104 85,-104 85,-104 79,-104 73,-98 73,-92 73,-92 73,-80 73,-80 73,-74 79,-68 85,-68 85,-68 228,-68 228,-68 234,-68 240,-74 240,-80 240,-80 240,-92 240,-92 240,-98 234,-104 228,-104"/>
+<text text-anchor="middle" x="156.5" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">DashboardFragment</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge4" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M232.71,-135.83C219.47,-127.35 203.39,-117.05 189.41,-108.09"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="190.37,-105.8 183.16,-104.08 187.73,-109.92 190.37,-105.8"/>
+</g>
+<!-- n7 -->
+<g id="node8" class="node">
+<title>n7</title>
+<path fill="#fff1d7" stroke="#dda258" stroke-width="1.3" d="M456.5,-104C456.5,-104 270.5,-104 270.5,-104 264.5,-104 258.5,-98 258.5,-92 258.5,-92 258.5,-80 258.5,-80 258.5,-74 264.5,-68 270.5,-68 270.5,-68 456.5,-68 456.5,-68 462.5,-68 468.5,-74 468.5,-80 468.5,-80 468.5,-92 468.5,-92 468.5,-98 462.5,-104 456.5,-104"/>
+<text text-anchor="middle" x="363.5" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#6e4312">Unimplemented fragments</text>
+</g>
+<!-- n4&#45;&gt;n7 -->
+<g id="edge6" class="edge">
+<title>n4&#45;&gt;n7</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M286.55,-135.83C300.03,-127.28 316.45,-116.86 330.65,-107.85"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="331.98,-109.9 336.58,-104.08 329.36,-105.76 331.98,-109.9"/>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#d7f4ef" stroke="#62baad" stroke-width="1.3" d="M225.5,-36C225.5,-36 87.5,-36 87.5,-36 81.5,-36 75.5,-30 75.5,-24 75.5,-24 75.5,-12 75.5,-12 75.5,-6 81.5,0 87.5,0 87.5,0 225.5,0 225.5,0 231.5,0 237.5,-6 237.5,-12 237.5,-12 237.5,-24 237.5,-24 237.5,-30 231.5,-36 225.5,-36"/>
+<text text-anchor="middle" x="156.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#144b4b">Quick action layout</text>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge5" class="edge">
+<title>n5&#45;&gt;n6</title>
+<path fill="none" stroke="#668b99" stroke-width="1.55" d="M156.5,-67.66C156.5,-60.29 156.5,-51.57 156.5,-43.55"/>
+<polygon fill="#668b99" stroke="#668b99" stroke-width="1.55" points="158.95,-43.45 156.5,-36.45 154.05,-43.45 158.95,-43.45"/>
+</g>
+</g>
+</svg>
